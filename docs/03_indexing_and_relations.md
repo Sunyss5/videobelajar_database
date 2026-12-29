@@ -66,6 +66,7 @@ Seluruh index di bawah ini dipetakan 1-to-1 ke skema SQL DDL pada **Step 5** (`s
 | `tutors` | `idx_tutors_company` | `company` | SINGLE | Mendukung filter/pengelompokan instruktur berdasarkan perusahaan asal. |
 | **`courses`** | `PRIMARY` | `id` | PRIMARY *(Clustered)* | Lookup utama halaman detail kelas (`1.3 Detail Produk`) dan `JOIN` dari tabel anak. |
 | `courses` | `uq_courses_slug` | `slug` | UNIQUE | Mempercepat pembukaan halaman detail lewat URL slug (`/courses/ui-ux-designer`) dan mencegah duplikat URL. |
+| `courses` | `idx_courses_category_id` | `category_id` | SINGLE *(FK)* | Mengindeks FK `category_id` secara eksplisit (menghindari auto-index tersembunyi InnoDB) untuk mempercepat `JOIN courses ↔ course_categories` dan pengecekan `ON DELETE RESTRICT`. |
 | `courses` | `idx_courses_tutor_id` | `tutor_id` | SINGLE *(FK)* | Mengoptimalkan `JOIN courses ↔ tutors` serta daftar kelas yang diajar seorang tutor. |
 | `courses` | `idx_courses_status_category_price` | `(status, category_id, price)` | COMPOSITE | Mengoptimalkan query katalog `1.1 Beranda` & `1.2 Semua Produk`: filter kelas terbit + bidang studi + rentang/sorting harga (`WHERE status='published' AND category_id=? ORDER BY price`). |
 | `courses` | `idx_courses_status_rating` | `(status, rating_avg)` | COMPOSITE | Mengoptimalkan pengurutan `Rating Tertinggi / Terendah` pada kelas yang berstatus `published`. |

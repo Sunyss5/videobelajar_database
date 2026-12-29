@@ -39,7 +39,8 @@ videobelajar_database/
 │   ├── 01_schema_videobelajar.sql         # DDL pembuatan database, tabel, constraint & index
 │   └── 02_seed_videobelajar.sql           # Data awal realistis untuk verifikasi relasi
 └── submission/
-    └── ...                                # Dokumen skema database final (DOCX & PDF, mengikuti 4 bagian template resmi)
+    ├── M. Zainul Arifin_21049_Dokumentasi_Skema_Database_VideoBelajar.docx
+    └── M. Zainul Arifin_21049_Dokumentasi_Skema_Database_VideoBelajar.pdf
 ```
 
 ---
@@ -71,7 +72,7 @@ videobelajar_database/
 - [x] **Step 3:** Matriks relasi/kardinalitas & strategi indexing lengkap seluruh 13 tabel (`docs/03_indexing_and_relations.md`).
 - [x] **Step 4:** Visualisasi Diagram ERD (`erd/videobelajar_erd.drawio`, `.svg`, `.png`, `.pdf` — file terpisah sesuai template resmi).
 - [x] **Step 5:** Preparation Database MySQL 8.0 (`sql/01_schema_videobelajar.sql` & `sql/02_seed_videobelajar.sql`).
-- [ ] **Step 6:** Penyusunan dokumen skema database final PDF & DOCX (`submission/`, mengikuti 4 bagian `Template_Dokumentasi_Skema_Database_FSD20.docx` tanpa menempel ERD di dalamnya).
+- [x] **Step 6:** Penyusunan dokumen skema database final PDF & DOCX (`submission/`, mengikuti 4 bagian `Template_Dokumentasi_Skema_Database_FSD20.docx` tanpa menempel ERD di dalamnya).
 
 ---
 

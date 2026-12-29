@@ -19,3 +19,13 @@ Desktop.ini
 
 # Dependencies
 node_modules/
+
+# Database backup dumps
+*.bak
+*.dump
+*.sql.gz
+
+# Local working / redundant files (kept locally, not pushed to GitHub)
+docs/
+erd/*.svg
+submission/*.docx

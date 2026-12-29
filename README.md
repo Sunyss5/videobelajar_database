@@ -24,23 +24,18 @@ Fokus utama mission ini adalah merancang struktur basis data relasional yang len
 
 ```text
 videobelajar_database/
+├── .env.example
 ├── .gitignore
 ├── README.md
-├── docs/
-│   ├── 01_entity_analysis_and_naming.md   # Analisis Figma, pemetaan 13 tabel & naming convention (5%)
-│   ├── 02_data_dictionary_and_types.md    # Kamus data & alasan pemilihan tipe data (5%)
-│   └── 03_indexing_and_relations.md       # Matriks relasi/kardinalitas & strategi indexing (10%)
 ├── erd/
-│   ├── videobelajar_erd.drawio            # Source diagram ERD editable (draw.io) (80%)
-│   ├── videobelajar_erd.svg               # Ekspor vektor ERD
-│   ├── videobelajar_erd.png               # Ekspor gambar resolusi tinggi ERD
+│   ├── videobelajar_erd.drawio            # Source diagram ERD editable (draw.io)
+│   ├── videobelajar_erd.png               # Preview gambar resolusi tinggi ERD
 │   └── videobelajar_erd.pdf               # File PDF ERD terpisah untuk pengumpulan
 ├── sql/
 │   ├── 01_schema_videobelajar.sql         # DDL pembuatan database, tabel, constraint & index
 │   └── 02_seed_videobelajar.sql           # Data awal realistis untuk verifikasi relasi
 └── submission/
-    ├── M. Zainul Arifin_21049_Dokumentasi_Skema_Database_VideoBelajar.docx
-    └── M. Zainul Arifin_21049_Dokumentasi_Skema_Database_VideoBelajar.pdf
+    └── M. Zainul Arifin_21049_Mission Intermediate Backend 1A.pdf   # Dokumen final + lampiran ERD (1 PDF)
 ```
 
 ---

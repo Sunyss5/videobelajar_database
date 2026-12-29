@@ -68,7 +68,7 @@ videobelajar_database/
 
 - [x] **Step 1:** Setup folder proyek & Git, `.gitignore`, `README.md`, analisis entitas Figma & standar naming convention (`docs/01_entity_analysis_and_naming.md`).
 - [x] **Step 2:** Kamus data lengkap seluruh 13 tabel & alasan pemilihan tipe data (`docs/02_data_dictionary_and_types.md`).
-- [ ] **Step 3:** Matriks relasi/kardinalitas & strategi indexing lengkap seluruh 13 tabel (`docs/03_indexing_and_relations.md`).
+- [x] **Step 3:** Matriks relasi/kardinalitas & strategi indexing lengkap seluruh 13 tabel (`docs/03_indexing_and_relations.md`).
 - [ ] **Step 4:** Visualisasi Diagram ERD (`erd/videobelajar_erd.drawio`, `.svg`, `.png`, `.pdf` — file terpisah sesuai template resmi).
 - [ ] **Step 5:** Preparation Database MySQL 8.0 (`sql/01_schema_videobelajar.sql` & `sql/02_seed_videobelajar.sql`).
 - [ ] **Step 6:** Penyusunan dokumen skema database final PDF & DOCX (`submission/`, mengikuti 4 bagian `Template_Dokumentasi_Skema_Database_FSD20.docx` tanpa menempel ERD di dalamnya).
